@@ -39,14 +39,6 @@ If you find this survey helpful, please cite our paper:
 }
 ```
 
-# 📋 Update List
-
-**2025/01/01**: **[News]!** Happy New Year! I am updating the survey on this topic and will **fully** update the site when the survey is updated to Arxiv.
-
-**2025/12/01**: **[News]!** Our survey paper is publicly available on Arxiv ([Paper Link](https://arxiv.org/abs/2512.04770)).
-
-**2026/06/26**: **[News]!** Our survey paper is accepted with minor revisions by **IEEE Transactions on Evolutionary Computation (IF=15.9)**.
-
 # 🔥 Comments
 * [![PR's Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat)](http://makeapullrequest.com)Feel free to pull requests or contact us if you find any related papers that are not included here.
 The process to submit a pull request is as follows:
@@ -65,7 +57,6 @@ The process to submit a pull request is as follows:
 Here is a quick menu .^_^. : </p>
   
 - [🚀 Embodied Co-Design for Rapidly Evolving Agents: Taxonomy, Frontiers, and Challenges](#-embodied-co-design-for-rapidly-evolving-agents-taxonomy-frontiers-and-challenges)
-- [📋 Update List](#-update-list)
 - [🔥 Comments](#-comments)
 - [🎥 Overview](#-overview)
 	- [Taxonomy of Embodied Co-Design](#taxonomy-of-embodied-co-design)
@@ -118,6 +109,16 @@ The following picture introduces 4 general ECD frameworks, with the last sub-fig
 # :star: Latest ECD Works
 |Paper| Published in |Embodied Agent|Code&Page|                               
 |:---------|:---------------------------------------------------|:-------------:|:-------------|
+|[Hierarchical Central Pattern Generators for Zero-Shot Multi-Task Transfer of Evolved Morphologies and Controllers](https://arxiv.org/abs/2612.14470)|**Arxiv 2026**|Modular Robot|[Code](https://github.com/kgd-al/apets-ariel)|
+|[Language to Co-Design (L2D): Towards Self Evolving Robots](https://arxiv.org/abs/2612.06259)|**Arxiv 2026**|Rigid Robot|[Page](https://an-axolotl.github.io/Language-Co-Design/)|
+|[DiffSAM: Differentiable Simulation with Slack-Enabled Artificial Muscles for Co-Designing Musculoskeletal Robots](https://arxiv.org/abs/2612.00988)|**Arxiv 2026**|Musculoskeletal Robot|-|
+|[EmbodiX: Robot morphology bridges task intent and robot-native action for embodied intelligence](https://arxiv.org/abs/2612.07456)|**Arxiv 2026**|Rigid Robot|-|
+|[Task-specific co-design of modular robotic manipulators for collision-free manipulation tasks](https://www.sciencedirect.com/science/article/pii/S2590123026055696)|**Results in Engineering 2026**|Robotic Manipulators|-|
+|[Why Stop at Software? Recursive Self-Improvement Reaches Robot Hardware](https://arxiv.org/abs/2611.39816)|**Arxiv 2026**|Robotic Manipulators|-|
+|[Learning a Subequivariant Morphology-Behaviour Co-Evolution Policy in 3D Environments](https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/cit2.70181)|**CAAI 2026**|Rigid Robot|-|
+|[RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop](https://arxiv.org/abs/2611.23855)|**Arxiv 2026**|Modular Robot|-|
+|[H-GRACE: Human-Grasp-Guided Co-Optimization of Dexterous Hand Morphology and Grasp Poses](https://arxiv.org/abs/2611.23855)|**TII 2026**|Robotic Manipulators|-|
+|[Co-optimization of Robot Locomotion and Constraint-Aware Terrain Design via Automatic Curriculum Generation](https://link.springer.com/chapter/10.1007/978-981-92-8110-7_27)|**ICONIP 2026**|Rigid Robot|-|
 |[Structure-Actuation Co-Design of All-Electric Heavy-Duty Robotic Manipulators](https://arxiv.org/abs/2610.36996)|**Arxiv 2026**|Robotic Manipulators|-|
 |[MorphoGen: Free-Form XML Evolution for Robot Morphology Design](https://arxiv.org/abs/2611.02462)|**NIPS 2026**|Rigid Robot|[Code](https://github.com/tsinghua-fib-lab/MorphoGen)|
 |[Learning Purposeful Co-designs of Bio-inspired Quadrupedal Robots](https://arxiv.org/abs/2611.02462)|**Arxiv 2026**|Quadrupedal Robots|-|
