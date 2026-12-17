@@ -13,7 +13,7 @@
 # 🚀 Embodied Co-Design for Rapidly Evolving Agents: Taxonomy, Frontiers, and Challenges
 <p style="text-align:justify;"> The co-evolution of brain and body empowers animals to exhibit complex behaviors in their environments. Motivated by this natural synergy, Embodied Co-Design (ECD) has emerged as a transformative paradigm for the development of intelligent agents, including both physical robots and virtual creatures. In contrast to conventional approaches that primarily focus on control optimization, ECD jointly optimizes an agent's morphology and control, thereby enhancing environmental interactions and improving task performance compared to control design alone.</p>
 
-<div align=center><img src="images/cover4.jpg" width="99%"></div>
+<div align=center><img src="images/cover4.png" width="99%"></div>
 
 <p style="text-align:justify;"><b>🔑 Contributions to Embodied AI:</b> This work provides a comprehensive survey of ECD within the broader landscape of embodied intelligence. We begin with definitions of ECD and contextualize it within related fields such as evolutionary robotics, artificial life, and computational robot design. Next, we introduce a novel hierarchical taxonomy to classify design spaces and representation methods for control, morphology, and tasks, which allows us to analyze over one hundred recent studies in ECD. We review notable benchmarks and applications in both simulated and real-world scenarios. Finally, we identify significant challenges and offer insights into promising future research directions.
 
@@ -530,7 +530,7 @@ The following picture introduces 4 general ECD frameworks, with the last sub-fig
 </details>
 
 # :computer: Simulated Benchmarks for Embodied Co-Design
-<div align=center><img src="images/pf.jpg" width="90%"></div>
+<div align=center><img src="images/pf.png" width="90%"></div>
 <details>
 <summary>References (Click to expand ⬇️)</summary>
 	
