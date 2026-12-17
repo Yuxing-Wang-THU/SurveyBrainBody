@@ -98,7 +98,7 @@ The creation of an embodied agent hinges on three critical components: <b>Contro
 
 <p style="text-align:justify;"><b>4. Co-Design Algorithms (A machine that can design other machines)</b>: An effective co-design algorithm integrates the optimization of control, morphology, and environmental interactions. Unlike traditional methods that treat these components separately, co-design algorithms aim to simultaneously refine all aspects, leading to more efficient and adaptive agents. These algorithms leverage advanced techniques to explore and exploit the co-design space, optimizing for performance across diverse tasks and environments.</p>
 
-<div align=center><img src="images/tax.png" width="98%"></div>
+<div align=center><img src="images/tax.jpg" width="97%"></div>
 
 <b>:book: We provide a detailed analysis of ECD methods based on the proposed taxonomy. Please refer to our paper when it is available online.</b>
 
