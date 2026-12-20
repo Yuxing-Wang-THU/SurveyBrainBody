@@ -31,12 +31,15 @@ We hope that this survey can serve as a reference-worthy and stimulating contrib
 # 🍀 Citation
 If you find this survey helpful, please cite our paper:
 ```
-@article{wang2025embodied,
-  title={Embodied Co-Design for Rapidly Evolving Agents: Taxonomy, Frontiers, and Challenges},
+@article{wang2026embodied,
   author={Wang, Yuxing and Chen, Zhiyu and Zhang, Tiantian and Yin, Qiyue and Chang, Yongzhe and Li, Zhiheng and Wang, Liang and Wang, Xueqian},
-  journal={arXiv preprint arXiv:2512.04770},
-  year={2025}
-}
+  journal={IEEE Transactions on Evolutionary Computation}, 
+  title={Embodied Co-Design for Rapidly Evolving Agents: Taxonomy, Frontiers, and Challenges}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-1},
+  doi={10.1109/TEVC.2026.3764505}}
 ```
 
 # 🔥 Comments
