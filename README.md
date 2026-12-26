@@ -551,6 +551,7 @@ The following picture introduces 4 general ECD frameworks, with the last sub-fig
 |**RoboGen**</br>[Code](https://robogen.org/docs/get-started/)&[Page](https://robogen.org/)|[RoboGen: Robot Generation through Artificial Evolution](https://direct.mit.edu/isal/proceedings/alife2014/26/136/99059)|Modular Robot|`No`|
 |**EMR-Unity**</br>[Code](https://github.com/FrankVeenstra/EvolvingModularRobots_Unity)|[EMR: Evolving Modular Robots](https://github.com/FrankVeenstra/EvolvingModularRobots_Unity)|Modular Robot|`No`|
 |[Co-design Gym](https://arxiv.org/abs/2610.02366)|[Co-design Gym: A Unified Benchmark for Embodiment-Policy Co-optimization](https://arxiv.org/abs/2610.02366)|Rigid Robot|`No`|
+|**itwalks (MuJoCo)**</br>[Code](https://github.com/abdumutalipabay0/itwalks)&[Page](https://abdumutalipabay0.github.io/itwalks/)|- (open-source tool, no paper)|Legged Robot with Hobby Servos|`No`|
 </details>
 
 # :door: Embodied Co-Deisgn in Real World
